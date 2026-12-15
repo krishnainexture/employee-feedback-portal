@@ -1,0 +1,98 @@
+
+/* =================================
+   1. General Responsive Improvements
+================================= */
+
+html {
+    width: 100%;
+}
+
+body {
+    min-width: 320px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* =================================
+   2. Tablet - 768px and below
+================================= */
+
+@media screen and (max-width: 768px) {
+
+    header {
+        padding: 20px 15px;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    main {
+        width: 94%;
+        margin: 20px auto;
+    }
+
+    section {
+        padding: 20px;
+    }
+
+}
+
+/* =================================
+   3. Mobile - 480px and below
+================================= */
+
+@media screen and (max-width: 480px) {
+
+    header {
+        padding: 18px 12px;
+    }
+
+    header h1 {
+        font-size: 21px;
+    }
+
+    header p {
+        font-size: 14px;
+    }
+
+    main {
+        width: 100%;
+        margin: 15px auto;
+        padding: 0 12px;
+    }
+
+    section {
+        padding: 16px;
+        margin-bottom: 18px;
+        border-radius: 8px;
+    }
+
+    section h2 {
+        font-size: 19px;
+        margin-bottom: 15px;
+    }
+
+    input,
+    select,
+    textarea {
+        font-size: 16px;
+        padding: 10px;
+    }
+
+    button {
+        width: 100%;
+        padding: 13px;
+        font-size: 15px;
+    }
+
+    footer {
+        text-align: center;
+        padding: 15px;
+        font-size: 13px;
+    }
+
+}
