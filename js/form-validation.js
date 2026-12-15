@@ -108,10 +108,29 @@ feedbackForm.addEventListener("submit", function (event) {
         isValid = false;
     }
 
-    // Final result
-    if (isValid) {
-        formMessage.textContent =
-            "Your feedback has passed validation successfully!";
-    }
+  if (isValid) {
+
+    // Create feedback object
+    const feedback = {
+        id: Date.now(),
+        employeeName: employeeName.value.trim(),
+        email: email.value.trim(),
+        department: department.value,
+        category: category.value,
+        rating: Number(rating.value),
+        message: message.value.trim(),
+        date: new Date().toISOString()
+    };
+
+    // Save feedback
+    saveFeedback(feedback);
+
+    // Display success message
+    formMessage.textContent =
+        "Your feedback has been saved successfully!";
+
+    // Reset form
+    feedbackForm.reset();
+}
 
 });
