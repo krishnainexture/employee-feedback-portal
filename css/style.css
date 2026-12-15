@@ -99,3 +99,22 @@ button:active {
 section:last-child p {
     color: #666666;
 }
+
+.error-message {
+    display: block;
+    color: #dc2626;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+input[aria-invalid="true"],
+select[aria-invalid="true"],
+textarea[aria-invalid="true"] {
+    border-color: #dc2626;
+}
+
+#formMessage {
+    margin-top: 15px;
+    font-weight: bold;
+    color: #15803d;
+}

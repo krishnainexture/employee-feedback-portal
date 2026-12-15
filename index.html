@@ -16,74 +16,96 @@
         <p>Share your thoughts and suggestions to help us improve!</p>
     </header>
 
+
     <main>
-        <h2>Submit Your Feedback</h2>
+        <section>
+            <h2>Submit Your Feedback</h2>
 
-        <form id="feedbackForm">
-            <!-- Employee Information -->
-            <div>
-                <label for="employeeName">Employee Name:</label>
-                <input type="text" id="employeeName" name="employeeName" placeholder="Enter your name" required>
-            </div>
+            <form id="feedbackForm" novalidate>
 
-            <!-- Email -->
-            <div>
-                <label for="email">Email Address</label>
-                <input type="email" id="email" name="email" placeholder="Enter your email" required>
-            </div>
+                <!-- Employee Name -->
+                <div>
+                    <label for="employeeName">Employee Name:</label>
+                    <input type="text" id="employeeName" name="employeeName" placeholder="Enter your name" required>
 
-            <!-- Department -->
-            <div>
-                <label for="department">Department</label>
-                <select id="department" name="department" required>
-                    <option value="">Select Department</option>
-                    <option value="Development">Development</option>
-                    <option value="Testing">Testing</option>
-                    <option value="HR">HR</option>
-                    <option value="Management">Management</option>
-                </select>
-            </div>
-            <!-- Feedback Category -->
-            <div>
-                <label for="category">Feedback Category</label>
-                <select id="category" name="category" required>
-                    <option value="">Select Category</option>
-                    <option value="Work Environment">Work Environment</option>
-                    <option value="Management">Management</option>
-                    <option value="Team Collaboration">Team Collaboration</option>
-                    <option value="Work Culture">Work Culture</option>
-                </select>
-            </div>
+                    <small id="employeeNameError" class="error-message" aria-live="polite"></small>
+                </div>
 
-            <div>
-                <label for="Rating">Rating</label>
-                <select id="Rating" name="Rating" required>
-                    <option value="">Select Rating</option>
-                    <option value="1">1 - Poor</option>
-                    <option value="2">2 - Fair</option>
-                    <option value="3">3 - Good</option>
-                    <option value="4">4 - Very Good</option>
-                    <option value="5">5 - Excellent</option>
-                </select>
-            </div>
+                <!-- Email -->
+                <div>
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
 
-            <!-- Feedback Message -->
-            <div>
-                <label for="message">Feedback Message</label>
-                <textarea id="message" name="message" placeholder="Write your feedback..." rows="5" required></textarea>
-            </div>
+                    <small id="emailError" class="error-message" aria-live="polite"></small>
+                </div>
 
+                <!-- Department -->
+                <div>
+                    <label for="department">Department</label>
+                    <select id="department" name="department" required>
+                        <option value="">Select Department</option>
+                        <option value="Development">Development</option>
+                        <option value="Testing">Testing</option>
+                        <option value="HR">HR</option>
+                        <option value="Management">Management</option>
+                    </select>
 
-            <!-- Submit Button -->
-            <button type="submit">Submit Feedback</button>
+                    <small id="departmentError" class="error-message" aria-live="polite"></small>
+                </div>
 
+                <!-- Feedback Category -->
+                <div>
+                    <label for="category">Feedback Category</label>
+                    <select id="category" name="category" required>
+                        <option value="">Select Category</option>
+                        <option value="Work Environment">Work Environment</option>
+                        <option value="Management">Management</option>
+                        <option value="Team Collaboration">Team Collaboration</option>
+                        <option value="Work Culture">Work Culture</option>
+                    </select>
 
-        </form>
+                    <small id="categoryError" class="error-message" aria-live="polite"></small>
+                </div>
+
+                <!-- Rating -->
+                <div>
+                    <label for="rating">Rating</label>
+                    <select id="rating" name="rating" required>
+                        <option value="">Select Rating</option>
+                        <option value="1">1 - Poor</option>
+                        <option value="2">2 - Fair</option>
+                        <option value="3">3 - Good</option>
+                        <option value="4">4 - Very Good</option>
+                        <option value="5">5 - Excellent</option>
+                    </select>
+
+                    <small id="ratingError" class="error-message" aria-live="polite"></small>
+                </div>
+
+                <!-- Feedback Message -->
+                <div>
+                    <label for="message">Feedback Message</label>
+                    <textarea id="message" name="message" placeholder="Write your feedback..." rows="5"
+                        required></textarea>
+
+                    <small id="messageError" class="error-message" aria-live="polite"></small>
+                </div>
+
+                <!-- Submit Button -->
+                <button type="submit">Submit Feedback</button>
+
+                <p id="formMessage" role="status" aria-live="polite"></p>
+
+            </form>
+        </section>
     </main>
+
 
     <footer>
         <p>&copy; 2026 Employee Feedback Portal</p>
     </footer>
+
+    <script src="js/form-validation.js" defer></script>
 
 </body>
 
