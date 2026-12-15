@@ -61,3 +61,5 @@ function deleteFeedback(id) {
         JSON.stringify(updatedList)
     );
 }
+
+// store in local storage
