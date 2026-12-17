@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback List | Employee Feedback Portal</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/feedback-list.css">
+</head>
+
+<body>
+
+    <!-- Application Header -->
+    <header class="app-header">
+        <div class="logo">
+            <h1>Employee Feedback Portal</h1>
+        </div>
+
+        <nav class="main-navigation">
+            <a href="index.html">Dashboard</a>
+            <a href="submit-feedback.html">Submit Feedback</a>
+            <a href="feedback-list.html" class="active">Feedback List</a>
+        </nav>
+    </header>
+
+    <!-- Feedback Management -->
+    <main class="feedback-list-container">
+
+        <section class="page-heading">
+            <h2>Feedback Management</h2>
+            <p>View and manage all employee feedback submissions.</p>
+        </section>
+
+        <!-- Search and Filter -->
+        <section class="filter-section">
+
+            <div class="search-box">
+                <label for="searchFeedback">Search Feedback</label>
+                <input
+                    type="search"
+                    id="searchFeedback"
+                    placeholder="Search by employee name or email..."
+                >
+            </div>
+
+            <div class="filter-box">
+                <label for="departmentFilter">Department</label>
+                <select id="departmentFilter">
+                    <option value="">All Departments</option>
+                    <option value="Development">Development</option>
+                    <option value="Testing">Testing</option>
+                    <option value="HR">HR</option>
+                    <option value="Management">Management</option>
+                </select>
+            </div>
+
+            <div class="filter-box">
+                <label for="ratingFilter">Rating</label>
+                <select id="ratingFilter">
+                    <option value="">All Ratings</option>
+                    <option value="5">5 Stars</option>
+                    <option value="4">4 Stars</option>
+                    <option value="3">3 Stars</option>
+                    <option value="2">2 Stars</option>
+                    <option value="1">1 Star</option>
+                </select>
+            </div>
+
+            <div class="sort-box">
+                <label for="sortFeedback">Sort By</label>
+                <select id="sortFeedback">
+                    <option value="newest">Newest First</option>
+                    <option value="oldest">Oldest First</option>
+                    <option value="highest">Highest Rating</option>
+                    <option value="lowest">Lowest Rating</option>
+                </select>
+            </div>
+
+        </section>
+
+        <!-- Feedback Table -->
+        <section class="feedback-table-section">
+
+            <div class="table-header">
+                <h2>All Feedback</h2>
+                <span id="feedbackCount">Total: 0</span>
+            </div>
+
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Employee Name</th>
+                            <th>Department</th>
+                            <th>Category</th>
+                            <th>Rating</th>
+                            <th>Date</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="feedbackTableBody">
+                        <tr>
+                            <td colspan="6">No feedback available yet.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="app-footer">
+        <p>&copy; 2026 Employee Feedback Portal. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

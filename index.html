@@ -1,114 +1,77 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Employee Feedback Portal</title>
+    <title>Dashboard | Employee Feedback Portal</title>
+
     <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/dashboard.css">
 </head>
 
 <body>
 
-    <header>
-        <h1>Employee Feedback Portal</h1>
-        <p>Share your thoughts and suggestions to help us improve!</p>
+    <!-- Application Header -->
+    <header class="app-header">
+        <div class="logo">
+            <h1>Employee Feedback Portal</h1>
+        </div>
+
+        <nav class="main-navigation">
+            <a href="index.html" class="active">Dashboard</a>
+            <a href="submit-feedback.html">Submit Feedback</a>
+            <a href="feedback-list.html">Feedback List</a>
+        </nav>
     </header>
 
+    <!-- Main Dashboard -->
+    <main class="dashboard-container">
 
-    <main>
-        <section>
-            <h2>Submit Your Feedback</h2>
-
-            <form id="feedbackForm" novalidate>
-
-                <!-- Employee Name -->
-                <div>
-                    <label for="employeeName">Employee Name:</label>
-                    <input type="text" id="employeeName" name="employeeName" placeholder="Enter your name" required>
-
-                    <small id="employeeNameError" class="error-message" aria-live="polite"></small>
-                </div>
-
-                <!-- Email -->
-                <div>
-                    <label for="email">Email Address</label>
-                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
-
-                    <small id="emailError" class="error-message" aria-live="polite"></small>
-                </div>
-
-                <!-- Department -->
-                <div>
-                    <label for="department">Department</label>
-                    <select id="department" name="department" required>
-                        <option value="">Select Department</option>
-                        <option value="Development">Development</option>
-                        <option value="Testing">Testing</option>
-                        <option value="HR">HR</option>
-                        <option value="Management">Management</option>
-                    </select>
-
-                    <small id="departmentError" class="error-message" aria-live="polite"></small>
-                </div>
-
-                <!-- Feedback Category -->
-                <div>
-                    <label for="category">Feedback Category</label>
-                    <select id="category" name="category" required>
-                        <option value="">Select Category</option>
-                        <option value="Work Environment">Work Environment</option>
-                        <option value="Management">Management</option>
-                        <option value="Team Collaboration">Team Collaboration</option>
-                        <option value="Work Culture">Work Culture</option>
-                    </select>
-
-                    <small id="categoryError" class="error-message" aria-live="polite"></small>
-                </div>
-
-                <!-- Rating -->
-                <div>
-                    <label for="rating">Rating</label>
-                    <select id="rating" name="rating" required>
-                        <option value="">Select Rating</option>
-                        <option value="1">1 - Poor</option>
-                        <option value="2">2 - Fair</option>
-                        <option value="3">3 - Good</option>
-                        <option value="4">4 - Very Good</option>
-                        <option value="5">5 - Excellent</option>
-                    </select>
-
-                    <small id="ratingError" class="error-message" aria-live="polite"></small>
-                </div>
-
-                <!-- Feedback Message -->
-                <div>
-                    <label for="message">Feedback Message</label>
-                    <textarea id="message" name="message" placeholder="Write your feedback..." rows="5"
-                        required></textarea>
-
-                    <small id="messageError" class="error-message" aria-live="polite"></small>
-                </div>
-
-                <!-- Submit Button -->
-                <button type="submit">Submit Feedback</button>
-
-                <p id="formMessage" role="status" aria-live="polite"></p>
-
-            </form>
+        <section class="welcome-section">
+            <h2>Dashboard Overview</h2>
+            <p>Welcome to the Employee Feedback Management Portal.</p>
         </section>
+
+        <!-- Summary Cards -->
+        <section class="summary-section">
+
+            <article class="summary-card">
+                <h3>Total Feedback</h3>
+                <p id="totalFeedback">0</p>
+            </article>
+
+            <article class="summary-card">
+                <h3>Average Rating</h3>
+                <p id="averageRating">0.0</p>
+            </article>
+
+            <article class="summary-card">
+                <h3>Departments</h3>
+                <p id="totalDepartments">0</p>
+            </article>
+
+        </section>
+
+        <!-- Recent Feedback -->
+        <section class="recent-feedback-section">
+            <div class="section-header">
+                <h2>Recent Feedback</h2>
+                <a href="feedback-list.html">View All</a>
+            </div>
+
+            <div id="recentFeedback">
+                <p>No feedback available yet.</p>
+            </div>
+        </section>
+
     </main>
 
-
-    <footer>
-        <p>&copy; 2026 Employee Feedback Portal</p>
+    <!-- Footer -->
+    <footer class="app-footer">
+        <p>&copy; 2026 Employee Feedback Portal. All rights reserved.</p>
     </footer>
 
-    <script src="js/form-validation.js" defer></script>
-    <script src="js/storage.js" defer></script>
-
-
 </body>
-
 </html>
