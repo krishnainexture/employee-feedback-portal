@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback Details | Employee Feedback Portal</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/feedback-details.css">
+</head>
+
+<body>
+
+    <!-- Application Header -->
+    <header class="app-header">
+        <div class="logo">
+            <h1>Employee Feedback Portal</h1>
+        </div>
+
+        <nav class="main-navigation">
+            <a href="index.html">Dashboard</a>
+            <a href="submit-feedback.html">Submit Feedback</a>
+            <a href="feedback-list.html">Feedback List</a>
+        </nav>
+    </header>
+
+    <!-- Feedback Details -->
+    <main class="details-container">
+
+        <section class="page-heading">
+            <h2>Feedback Details</h2>
+            <p>View complete information about the selected feedback.</p>
+        </section>
+
+        <section class="details-section">
+
+            <div class="details-header">
+                <h3>Employee Information</h3>
+                <a href="feedback-list.html">Back to Feedback List</a>
+            </div>
+
+            <div id="feedbackDetails">
+
+                <div class="detail-item">
+                    <span class="detail-label">Employee Name</span>
+                    <p id="detailEmployeeName">Loading...</p>
+                </div>
+
+                <div class="detail-item">
+                    <span class="detail-label">Email Address</span>
+                    <p id="detailEmail">Loading...</p>
+                </div>
+
+                <div class="detail-item">
+                    <span class="detail-label">Department</span>
+                    <p id="detailDepartment">Loading...</p>
+                </div>
+
+                <div class="detail-item">
+                    <span class="detail-label">Feedback Category</span>
+                    <p id="detailCategory">Loading...</p>
+                </div>
+
+                <div class="detail-item">
+                    <span class="detail-label">Rating</span>
+                    <p id="detailRating">Loading...</p>
+                </div>
+
+                <div class="detail-item">
+                    <span class="detail-label">Submission Date</span>
+                    <p id="detailDate">Loading...</p>
+                </div>
+
+                <div class="detail-item feedback-message">
+                    <span class="detail-label">Feedback Message</span>
+                    <p id="detailMessage">Loading...</p>
+                </div>
+
+            </div>
+
+            <p id="detailsError" role="status" aria-live="polite"></p>
+
+        </section>
+
+        <div class="details-actions">
+            <a href="feedback-list.html">Back to Feedback List</a>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="app-footer">
+        <p>&copy; 2026 Employee Feedback Portal. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
