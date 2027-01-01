@@ -1,0 +1,146 @@
+
+/* =====================================
+   1. DETAILS CONTAINER
+===================================== */
+
+.details-container {
+    width: 90%;
+    max-width: 900px;
+    margin: 35px auto;
+}
+
+/* =====================================
+   2. DETAILS SECTION
+===================================== */
+
+.details-section {
+    background-color: var(--surface-color);
+    padding: 30px;
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+}
+
+/* =====================================
+   3. DETAILS HEADER
+===================================== */
+
+.details-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.details-header h3 {
+    font-size: 19px;
+}
+
+.details-header a {
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* =====================================
+   4. DETAILS GRID
+===================================== */
+
+#feedbackDetails {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+/* =====================================
+   5. INDIVIDUAL DETAIL ITEM
+===================================== */
+
+.detail-item {
+    padding: 15px;
+    background-color: #f9fafb;
+    border-radius: 8px;
+}
+
+.detail-label {
+    display: block;
+    color: var(--text-secondary);
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.detail-item p {
+    color: var(--text-primary);
+    font-size: 15px;
+    font-weight: 500;
+    overflow-wrap: anywhere;
+}
+
+/* =====================================
+   6. FEEDBACK MESSAGE
+===================================== */
+
+.feedback-message {
+    grid-column: 1 / -1;
+}
+
+.feedback-message p {
+    line-height: 1.8;
+    white-space: pre-wrap;
+}
+
+/* =====================================
+   7. DETAILS ERROR
+===================================== */
+
+#detailsError {
+    margin-top: 15px;
+    color: #dc2626;
+    font-size: 14px;
+}
+
+/* =====================================
+   8. DETAILS ACTIONS
+===================================== */
+
+.details-actions {
+    margin-top: 20px;
+}
+
+.details-actions a {
+    display: inline-block;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.details-actions a:hover {
+    text-decoration: underline;
+}
+
+/* =====================================
+   9. RESPONSIVE DETAILS
+===================================== */
+
+@media screen and (max-width: 600px) {
+
+    .details-section {
+        padding: 18px;
+    }
+
+    #feedbackDetails {
+        grid-template-columns: 1fr;
+    }
+
+    .feedback-message {
+        grid-column: auto;
+    }
+
+    .details-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+}
