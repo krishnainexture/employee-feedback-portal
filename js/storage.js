@@ -1,30 +1,50 @@
 
-// Storage key used by our application
 const STORAGE_KEY = "employeeFeedback";
+
+// Retrieve feedback records
+function getFeedback() {
+
+    try {
+        const savedData = localStorage.getItem(STORAGE_KEY);
+
+        if (!savedData) {
+            return [];
+        }
+
+        const feedbackList = JSON.parse(savedData);
+
+        if (!Array.isArray(feedbackList)) {
+            console.error("Stored feedback data is not an array.");
+            return [];
+        }
+
+        return feedbackList;
+
+    } catch (error) {
+        console.error("Unable to retrieve feedback:", error);
+        return [];
+    }
+}
 
 // Save feedback
 function saveFeedback(feedback) {
 
-    // Get existing feedback records
-    const feedbackList = getFeedback();
+    try {
+        const feedbackList = getFeedback();
 
-    // Add new feedback to the array
-    feedbackList.push(feedback);
+        feedbackList.push(feedback);
 
-    // Save updated array in Local Storage
-    localStorage.setItem(
-        STORAGE_KEY,
-        JSON.stringify(feedbackList)
-    );
-}
+        localStorage.setItem(
+            STORAGE_KEY,
+            JSON.stringify(feedbackList)
+        );
 
-// Retrieve feedback
-function getFeedback() {
+        return true;
 
-    const savedData = localStorage.getItem(STORAGE_KEY);
-
-    // Return an empty array if nothing is saved
-    return savedData ? JSON.parse(savedData) : [];
+    } catch (error) {
+        console.error("Unable to save feedback:", error);
+        return false;
+    }
 }
 
 // Update feedback
@@ -32,14 +52,11 @@ function updateFeedback(updatedFeedback) {
 
     const feedbackList = getFeedback();
 
-    const updatedList = feedbackList.map(feedback => {
-
-        if (feedback.id === updatedFeedback.id) {
-            return updatedFeedback;
-        }
-
-        return feedback;
-    });
+    const updatedList = feedbackList.map(feedback =>
+        feedback.id === updatedFeedback.id
+            ? updatedFeedback
+            : feedback
+    );
 
     localStorage.setItem(
         STORAGE_KEY,
@@ -61,5 +78,3 @@ function deleteFeedback(id) {
         JSON.stringify(updatedList)
     );
 }
-
-// store in local storage

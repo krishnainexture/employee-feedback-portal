@@ -152,3 +152,14 @@
     }
 
 }
+/* Delete button */
+.feedback-table-section td button {
+    background-color: #dc2626;
+    padding: 7px 12px;
+    font-size: 13px;
+    margin-left: 5px;
+}
+
+.feedback-table-section td button:hover {
+    background-color: #b91c1c;
+}
