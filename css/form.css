@@ -1,0 +1,119 @@
+
+/* =====================================
+   1. FORM CONTAINER
+===================================== */
+
+.form-container {
+    max-width: 850px;
+    width: 90%;
+    margin: 35px auto;
+}
+
+/* =====================================
+   2. FORM SECTION
+===================================== */
+
+.feedback-form-section {
+    background-color: var(--surface-color);
+    padding: 30px;
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+}
+
+/* =====================================
+   3. FORM GROUP
+===================================== */
+
+.form-group {
+    margin-bottom: 22px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+/* =====================================
+   4. INPUT FIELDS
+===================================== */
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    background-color: #ffffff;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #9ca3af;
+}
+
+.form-group textarea {
+    min-height: 120px;
+}
+
+/* =====================================
+   5. VALIDATION MESSAGES
+===================================== */
+
+.error-message {
+    display: block;
+    color: #dc2626;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+input[aria-invalid="true"],
+select[aria-invalid="true"],
+textarea[aria-invalid="true"] {
+    border-color: #dc2626;
+}
+
+#formMessage {
+    margin-top: 15px;
+    color: #15803d;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* =====================================
+   6. FORM ACTIONS
+===================================== */
+
+.form-actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.reset-button {
+    background-color: #6b7280;
+}
+
+.reset-button:hover {
+    background-color: #4b5563;
+}
+
+/* =====================================
+   7. RESPONSIVE FORM
+===================================== */
+
+@media screen and (max-width: 480px) {
+
+    .feedback-form-section {
+        padding: 18px;
+    }
+
+    .form-actions {
+        flex-direction: column;
+    }
+
+    .form-actions button {
+        width: 100%;
+    }
+
+}

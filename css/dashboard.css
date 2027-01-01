@@ -1,0 +1,177 @@
+
+/* =====================================
+   1. DASHBOARD CONTAINER
+===================================== */
+
+.dashboard-container {
+    width: 90%;
+    max-width: 1720px;
+    margin: 35px auto;
+}
+
+/* =====================================
+   2. WELCOME SECTION
+===================================== */
+
+.welcome-section {
+    background-color: transparent;
+    box-shadow: none;
+    padding: 0;
+    margin-bottom: 25px;
+}
+
+.welcome-section h2 {
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.welcome-section p {
+    color: var(--text-secondary);
+    font-size: 15px;
+}
+
+/* =====================================
+   3. SUMMARY SECTION
+===================================== */
+
+.summary-section {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+
+    background-color: transparent;
+    box-shadow: none;
+    padding: 0;
+    margin-bottom: 25px;
+}
+
+/* =====================================
+   4. SUMMARY CARDS
+===================================== */
+
+.summary-card {
+    background-color: var(--surface-color);
+    padding: 25px;
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+
+    border-left: 4px solid var(--primary-color);
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.summary-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+.summary-card h3 {
+    color: var(--text-secondary);
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.summary-card p {
+    color: var(--text-primary);
+    font-size: 30px;
+    font-weight: bold;
+}
+
+/* =====================================
+   5. RECENT FEEDBACK SECTION
+===================================== */
+
+.recent-feedback-section {
+    background-color: var(--surface-color);
+    padding: 25px;
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.section-header h2 {
+    font-size: 20px;
+}
+
+.section-header a {
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.section-header a:hover {
+    text-decoration: underline;
+}
+
+/* =====================================
+   6. RECENT FEEDBACK CONTENT
+===================================== */
+
+#recentFeedback {
+    color: var(--text-secondary);
+    font-size: 14px;
+}
+
+#recentFeedback p {
+    padding: 15px 0;
+}
+
+/* =====================================
+   7. RESPONSIVE DASHBOARD
+===================================== */
+
+@media screen and (max-width: 768px) {
+
+    .summary-section {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media screen and (max-width: 480px) {
+
+    .summary-section {
+        grid-template-columns: 1fr;
+    }
+
+    .summary-card {
+        padding: 20px;
+    }
+
+    .welcome-section h2 {
+        font-size: 23px;
+    }
+
+    .section-header {
+        align-items: flex-start;
+    }
+
+}
+
+.recent-feedback-item {
+    padding: 15px;
+    margin-bottom: 12px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    background-color: #ffffff;
+}
+
+.recent-feedback-item h3 {
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.recent-feedback-item p {
+    color: var(--text-secondary);
+    font-size: 14px;
+    margin-bottom: 3px;
+}
